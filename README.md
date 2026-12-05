@@ -7,7 +7,7 @@ A production-grade MVP for discovering, comparing, and making informed decisions
 
 ## 🚀 Live Demo
 
-**[Deploy your own instance](#deployment)** | **[View Features](#features)**
+https://college-ten-rosy.vercel.app/
 
 ## ✨ Features
 
